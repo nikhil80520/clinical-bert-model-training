@@ -1,0 +1,1 @@
+{"model_type": "clinical-modernbert-icd", "num_labels": 200, "base_model": "Simonlee711/Clinical_ModernBERT"}
